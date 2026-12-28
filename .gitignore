@@ -1,2 +1,9 @@
 # 本地分析目录，不纳入版本控制
 proj2_分析/
+
+# 环境变量与密钥文件
+.env
+*.env
+.env.*
+!.env.example
+!*.env.example
